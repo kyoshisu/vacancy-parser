@@ -1,0 +1,87 @@
+2026-11-30 20:49:19,655 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-11-30 20:49:19,693 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2026-11-30 20:49:19,693 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2026-11-30 20:49:19,709 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-11-30 20:49:19,709 INFO o.a.j.JMeter: Version 5.6.3
+2026-11-30 20:49:19,709 INFO o.a.j.JMeter: java.version=17.0.21.1
+2026-11-30 20:49:19,709 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-11-30 20:49:19,709 INFO o.a.j.JMeter: os.name=Windows 11
+2026-11-30 20:49:19,711 INFO o.a.j.JMeter: os.arch=amd64
+2026-11-30 20:49:19,711 INFO o.a.j.JMeter: os.version=10.0
+2026-11-30 20:49:19,711 INFO o.a.j.JMeter: file.encoding=Cp1251
+2026-11-30 20:49:19,711 INFO o.a.j.JMeter: java.awt.headless=true
+2026-11-30 20:49:19,711 INFO o.a.j.JMeter: Max memory     =268435456
+2026-11-30 20:49:19,711 INFO o.a.j.JMeter: Available Processors =8
+2026-11-30 20:49:19,727 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-11-30 20:49:19,732 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-11-30 20:49:19,732 INFO o.a.j.JMeter: JMeterHome=C:\apache-jmeter-5.6.3
+2026-11-30 20:49:19,732 INFO o.a.j.JMeter: user.dir  =C:\apache-jmeter-5.6.3\bin
+2026-11-30 20:49:19,732 INFO o.a.j.JMeter: PWD       =C:\apache-jmeter-5.6.3\bin
+2026-11-30 20:49:19,732 INFO o.a.j.JMeter: IP: 172.20.10.9 Name: HOME-PC FullName: HOME-PC
+2026-11-30 20:49:19,776 INFO o.a.j.s.FileServer: Default base='C:\apache-jmeter-5.6.3\bin'
+2026-11-30 20:49:19,776 INFO o.a.j.s.FileServer: Set new base='C:\projects\vacancy-parser-main'
+2026-11-30 20:49:20,140 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-30 20:49:20,197 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-30 20:49:20,201 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-30 20:49:20,208 INFO o.a.j.s.SaveService: Loading file: C:\projects\vacancy-parser-main\performance-test.jmx
+2026-11-30 20:49:20,312 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 20:49:20,312 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 20:49:20,312 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 20:49:20,312 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-30 20:49:20,312 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-30 20:49:20,312 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-30 20:49:20,326 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-11-30 20:49:20,363 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-11-30 20:49:20,363 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 20:49:20,363 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-11-30 20:49:20,378 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-11-30 20:49:20,378 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-11-30 20:49:20,530 INFO o.a.j.JMeter: Running test (1796057360530)
+2026-11-30 20:49:20,558 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : 10 Users
+2026-11-30 20:49:20,558 INFO o.a.j.e.StandardJMeterEngine: Starting 10 threads for group 10 Users.
+2026-11-30 20:49:20,558 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-11-30 20:49:20,558 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=10 ramp-up=5 delayedStart=false
+2026-11-30 20:49:20,575 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-1
+2026-11-30 20:49:20,575 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-11-30 20:49:20,576 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-11-30 20:49:20,606 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = HOME-PC
+2026-11-30 20:49:20,616 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-11-30 20:49:20,619 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-11-30 20:49:20,619 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-11-30 20:49:20,619 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-11-30 20:49:20,619 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-11-30 20:49:21,065 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-2
+2026-11-30 20:49:21,564 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-3
+2026-11-30 20:49:22,062 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-4
+2026-11-30 20:49:22,561 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-5
+2026-11-30 20:49:23,061 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-6
+2026-11-30 20:49:23,561 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-7
+2026-11-30 20:49:24,059 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-8
+2026-11-30 20:49:24,562 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-9
+2026-11-30 20:49:25,062 INFO o.a.j.t.JMeterThread: Thread started: 10 Users 1-10
+2026-11-30 20:49:30,018 INFO o.a.j.r.Summariser: summary +   1525 in 00:00:09 =  160.9/s Avg:    46 Min:    23 Max:    96 Err:     0 (0.00%) Active: 10 Started: 10 Finished: 0
+2026-11-30 20:50:00,002 INFO o.a.j.r.Summariser: summary +   6479 in 00:00:30 =  216.0/s Avg:    46 Min:    30 Max:   133 Err:     0 (0.00%) Active: 10 Started: 10 Finished: 0
+2026-11-30 20:50:00,005 INFO o.a.j.r.Summariser: summary =   8004 in 00:00:39 =  202.8/s Avg:    46 Min:    23 Max:   133 Err:     0 (0.00%)
+2026-11-30 20:50:20,569 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-2
+2026-11-30 20:50:20,569 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-2
+2026-11-30 20:50:20,572 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-1
+2026-11-30 20:50:20,572 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-1
+2026-11-30 20:50:20,577 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-8
+2026-11-30 20:50:20,577 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-8
+2026-11-30 20:50:20,581 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-10
+2026-11-30 20:50:20,581 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-5
+2026-11-30 20:50:20,586 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-5
+2026-11-30 20:50:20,586 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-3
+2026-11-30 20:50:20,586 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-10
+2026-11-30 20:50:20,586 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-3
+2026-11-30 20:50:20,589 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-9
+2026-11-30 20:50:20,589 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-9
+2026-11-30 20:50:20,592 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-4
+2026-11-30 20:50:20,592 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-4
+2026-11-30 20:50:20,594 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-6
+2026-11-30 20:50:20,594 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-6
+2026-11-30 20:50:20,597 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 10 Users 1-7
+2026-11-30 20:50:20,597 INFO o.a.j.t.JMeterThread: Thread finished: 10 Users 1-7
+2026-11-30 20:50:20,597 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-11-30 20:50:20,599 INFO o.a.j.r.Summariser: summary +   4964 in 00:00:21 =  241.0/s Avg:    41 Min:    27 Max:   129 Err:     0 (0.00%) Active: 0 Started: 10 Finished: 10
+2026-11-30 20:50:20,599 INFO o.a.j.r.Summariser: summary =  12968 in 00:01:00 =  215.9/s Avg:    44 Min:    23 Max:   133 Err:     0 (0.00%)
